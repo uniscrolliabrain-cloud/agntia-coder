@@ -38,3 +38,7 @@ Desarrollar únicamente capacidades autónomas en agntia-coder. La VM y el harne
 Leer el dossier antes de diseñar campañas o implementar. No duplicar el runtime del padre. Verificar los contratos efectivos de agente antes de decidir adaptadores. Conservar separación entre empresa operadora, producto, tenant consumidor y proyecto. El mismo middleware debe servir al SaaS independiente y al owner habilitado. Distinguir decisiones del fundador, hipótesis, propuestas y evidencia de implementación. No modificar el padre ni desplegar sin alcance autorizado. Registrar las decisiones posteriores sin borrar la visión original.
 
 Este repositorio es público en el momento de la inicialización documental. No incorporar secretos, credenciales ni datos de clientes.
+
+## Implementación inicial
+
+El fundador autorizó posteriormente crear el árbol vacío de capacidades con marcadores .gitkeep y construir exclusivamente el código técnico de instalación. Esta decisión sustituye la restricción anterior de no crear carpetas vacías. Los marcadores no son recursos implementados. Véase [README raíz](../README.md). No se autoriza propagación ni modificación funcional del padre.
