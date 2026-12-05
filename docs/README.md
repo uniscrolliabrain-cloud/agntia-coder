@@ -1,6 +1,9 @@
 # Documentación de Agntia Coder
 
-## Lectura obligatoria
+## Lectura obligatoria y orden de prevalencia
+
+[01 — Alcance y separación de capacidades](01-ALCANCE-Y-SEPARACION-DE-CAPACIDADES.md): directriz vigente de la fase actual; delimita padre, hijo y tenant, taxonomía, doce campañas, paquetes instalables y fases. Prevalece sobre cualquier ambigüedad de alcance del dossier 00. Leer ambos íntegramente.
+
 
 [00 — Dossier fundacional Agntia Coder](00-DOSSIER-FUNDACIONAL-AGNTIA-CODER.md)
 
@@ -25,6 +28,9 @@ Fuente de visión y decisiones del fundador, 5 de diciembre de 2026. No sustituy
 | 15 | Cuestiones abiertas |
 
 ## Reglas de continuidad
+
+Desarrollar únicamente capacidades autónomas en agntia-coder. La VM y el harness LLM coder permanecen en agente. No construir otro runtime, ni integrar prematuramente, ni desarrollar aún tenant comercial o landing. No crear carpetas vacías. La adaptación operativa al padre es posterior a la certificación autónoma.
+
 
 Leer el dossier antes de diseñar campañas o implementar. No duplicar el runtime del padre. Verificar los contratos efectivos de agente antes de decidir adaptadores. Conservar separación entre empresa operadora, producto, tenant consumidor y proyecto. El mismo middleware debe servir al SaaS independiente y al owner habilitado. Distinguir decisiones del fundador, hipótesis, propuestas y evidencia de implementación. No modificar el padre ni desplegar sin alcance autorizado. Registrar las decisiones posteriores sin borrar la visión original.
 
