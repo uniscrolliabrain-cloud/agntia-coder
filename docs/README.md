@@ -2,6 +2,8 @@
 
 ## Lectura obligatoria y orden de prevalencia
 
+[04 — Visión empresarial fundacional: academias agénticas, fabricación, distribución y cantera de talento](04-VISION-EMPRESARIAL-ACADEMIAS-AGENTICAS-Y-CANTERA-DE-TALENTO.md): lectura obligatoria para entender el negocio entero del fundador. Dos plataformas gemelas, unidad pedagógica de tres partes, suite de producción, distribución de AgntiaPro, trabajo remunerado y contratación de los mejores. Visión estratégica; no altera el alcance técnico ni autoriza nuevas integraciones.
+
 [02 — Stack, infraestructura e instalación técnica](02-STACK-INFRAESTRUCTURA-E-INSTALACION.md): alcance vigente de la primera instalación. Prevalece sobre propuestas anteriores de integración, propagación y orden de instalación: paquete técnico primero, capacidades reales después, integración funcional al final. No modificar UX ni inventar capacidades de prueba.
 
 
