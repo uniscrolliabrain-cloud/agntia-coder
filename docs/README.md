@@ -30,9 +30,13 @@ Fuente de visión y decisiones del fundador, 5 de diciembre de 2026. No sustituy
 | 14 | Criterios de aceptación |
 | 15 | Cuestiones abiertas |
 
+## Biblioteca de productos completos
+
+[03 — Biblioteca de plantillas completas de productos digitales](03-BIBLIOTECA-DE-PLANTILLAS-COMPLETAS.md): taxonomía aprobada de 45 categorías, incluidos documentos, hojas de cálculo animadas, formularios y herramientas profesionales. Amplía la taxonomía del documento 01 sin alterar el alcance técnico del 02. Directorios reservados, no productos implementados.
+
 ## Reglas de continuidad
 
-Desarrollar únicamente capacidades autónomas en agntia-coder. La VM y el harness LLM coder permanecen en agente. No construir otro runtime, ni integrar prematuramente, ni desarrollar aún tenant comercial o landing. No crear carpetas vacías. La instalación técnica mínima puede preceder al desarrollo de capacidades; la adaptación funcional y propagación son posteriores a su desarrollo y certificación. Seguir los gates del documento 02; no afirmar instalación sin evidencia.
+Desarrollar únicamente capacidades autónomas en agntia-coder. La VM y el harness LLM coder permanecen en agente. No construir otro runtime, ni integrar prematuramente, ni desarrollar aún tenant comercial o landing. Las carpetas taxonómicas vacías expresamente aprobadas se conservan con .gitkeep; no equivalen a implementación. La instalación técnica mínima puede preceder al desarrollo de capacidades; la adaptación funcional y propagación son posteriores a su desarrollo y certificación. Seguir los gates del documento 02; no afirmar instalación sin evidencia.
 
 
 Leer el dossier antes de diseñar campañas o implementar. No duplicar el runtime del padre. Verificar los contratos efectivos de agente antes de decidir adaptadores. Conservar separación entre empresa operadora, producto, tenant consumidor y proyecto. El mismo middleware debe servir al SaaS independiente y al owner habilitado. Distinguir decisiones del fundador, hipótesis, propuestas y evidencia de implementación. No modificar el padre ni desplegar sin alcance autorizado. Registrar las decisiones posteriores sin borrar la visión original.
